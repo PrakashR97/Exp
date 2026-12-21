@@ -1,1 +1,21 @@
 
+RIGHT("0" + (DT_WSTR,2)MONTH(@[System::StartTime]),2)
++
+RIGHT("0" + (DT_WSTR,2)DAY(@[System::StartTime]),2)
++
+(DT_WSTR,4)YEAR(@[System::StartTime])
+
+
+
+
+
+
+@[User::OutputFolder]
++
+REPLACE(@[User::FileName],".csv","")
++
+"_"
++
+@[User::CurrentDate]
++
+".csv"
